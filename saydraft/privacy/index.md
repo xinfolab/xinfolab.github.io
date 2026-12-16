@@ -9,7 +9,7 @@ description: Saydraft가 정보를 다루는 방법
 
 [English](#saydraft-privacy-policy)
 
-시행일: 2026년 12월 10일
+시행일: 2026년 12월 16일
 
 Saydraft는 노트와 녹음을 사용자의 기기에 저장하는 노트 앱입니다. 개발자는 사용자의 노트, 녹음, 계정 정보를 수집하지 않으며, 이를 받는 서버도 운영하지 않습니다. 앱에는 광고, 사용 분석, 오류 수집 도구가 없습니다.
 
@@ -18,7 +18,7 @@ Saydraft는 노트와 녹음을 사용자의 기기에 저장하는 노트 앱�
 | 정보 | 용도 | 기기 밖으로 전송 |
 |---|---|---|
 | 노트와 이미지 | 노트 작성과 표시 | Drive 동기화를 켰을 때, Android 자동 백업을 쓸 때, 사용자가 내보내거나 백업할 때, 다른 앱에서 열 때 |
-| 녹음과 입력 시점 | 녹음 재생, 녹음 중에 입력한 글 찾기 | 사용자가 내보내거나 백업에 넣을 때만 |
+| 녹음, 입력 시점, 녹음 이름, 북마크 | 녹음 재생, 녹음 중에 입력한 글과 북마크한 위치 찾기 | 사용자가 내보내거나 백업에 넣을 때만 |
 | 앱 설정 | 테마, 글자 크기 등의 설정 유지 | Android 자동 백업을 쓸 때 |
 | 연결한 Google 계정의 이메일 주소 | 설정 화면에 연결한 계정 표시 | 전송하지 않음 |
 
@@ -76,7 +76,7 @@ Drive 연결에는 Google Play 서비스를, 노트 표시에는 Android WebView
 
 # Saydraft Privacy Policy
 
-Effective date: December 10, 2026
+Effective date: December 16, 2026
 
 Saydraft is a note-taking app that stores your notes and recordings on your device. The developer does not collect your notes, recordings, or account information, and does not run a server that receives them. The app contains no advertising, analytics, or crash-reporting tools.
 
@@ -85,7 +85,7 @@ Saydraft is a note-taking app that stores your notes and recordings on your devi
 | Information | Purpose | Sent off your device |
 |---|---|---|
 | Notes and images | Writing and displaying notes | When Drive sync is on, when Android Auto Backup is in use, when you export or back them up, or when you open them in another app |
-| Recordings and typing times | Playing recordings and finding what you typed while recording | Only when you export them or include them in a backup |
+| Recordings, typing times, recording names, and bookmarks | Playing recordings and finding what you typed or bookmarked while recording | Only when you export them or include them in a backup |
 | App settings | Keeping your theme, text size, and other settings | When Android Auto Backup is in use |
 | Email address of the connected Google account | Showing the connected account in Settings | Never |
 
