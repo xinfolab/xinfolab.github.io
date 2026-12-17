@@ -1,17 +1,17 @@
 ---
 layout: page
-title: Saydraft 개인정보처리방침
-description: Saydraft가 정보를 다루는 방법
+title: Sidedot 개인정보처리방침
+description: Sidedot이 정보를 다루는 방법
 ---
 
-# Saydraft 개인정보처리방침
+# Sidedot 개인정보처리방침
 
 
-[English](#saydraft-privacy-policy)
+[English](#sidedot-privacy-policy)
 
-시행일: 2026년 12월 16일
+시행일: 2026년 12월 17일
 
-Saydraft는 노트와 녹음을 사용자의 기기에 저장하는 노트 앱입니다. 개발자는 사용자의 노트, 녹음, 계정 정보를 수집하지 않으며, 이를 받는 서버도 운영하지 않습니다. 앱에는 광고, 사용 분석, 오류 수집 도구가 없습니다.
+Sidedot은 노트와 녹음을 사용자의 기기에 저장하는 노트 앱입니다. 개발자는 사용자의 노트, 녹음, 계정 정보를 수집하지 않으며, 이를 받는 서버도 운영하지 않습니다. 앱에는 광고, 사용 분석, 오류 수집 도구가 없습니다.
 
 ## 기기에 저장하는 정보
 
@@ -49,7 +49,7 @@ Saydraft는 노트와 녹음을 사용자의 기기에 저장하는 노트 앱�
 
 - **내보내기**: 사용자가 고른 앱에 노트, 이미지, 녹음을 전달합니다. 전달한 뒤에는 그 앱의 방침을 따릅니다.
 - **백업**: 설정의 백업은 전체 노트와 이미지를 zip 파일 하나로 만들어 사용자가 고른 곳에 저장합니다. 녹음은 사용자가 고른 경우에만 넣습니다. 저장한 파일은 암호화하지 않으며, 클라우드 앱을 고르면 그 서비스에 저장됩니다.
-- **다른 앱의 노트 접근**: 사용자가 파일 앱이나 다른 앱의 파일 고르기 화면에서 Saydraft의 노트나 이미지, 폴더를 고르면 그 앱이 고른 항목을 읽고 고칠 수 있습니다. 녹음과 휴지통은 다른 앱에 보이지 않습니다.
+- **다른 앱의 노트 접근**: 사용자가 파일 앱이나 다른 앱의 파일 고르기 화면에서 Sidedot의 노트나 이미지, 폴더를 고르면 그 앱이 고른 항목을 읽고 고칠 수 있습니다. 녹음과 휴지통은 다른 앱에 보이지 않습니다.
 - **웹 이미지**: 노트에 웹 이미지 주소가 있으면 노트를 열 때 그 주소에서 이미지를 불러옵니다. 이때 이미지를 제공하는 서버에 기기의 IP 주소가 전달됩니다.
 - **링크**: 노트의 웹 링크를 누르면 브라우저에서 엽니다.
 
@@ -74,11 +74,11 @@ Drive 연결에는 Google Play 서비스를, 노트 표시에는 Android WebView
 
 <div lang="en" markdown="1">
 
-# Saydraft Privacy Policy
+# Sidedot Privacy Policy
 
-Effective date: December 16, 2026
+Effective date: December 17, 2026
 
-Saydraft is a note-taking app that stores your notes and recordings on your device. The developer does not collect your notes, recordings, or account information, and does not run a server that receives them. The app contains no advertising, analytics, or crash-reporting tools.
+Sidedot is a note-taking app that stores your notes and recordings on your device. The developer does not collect your notes, recordings, or account information, and does not run a server that receives them. The app contains no advertising, analytics, or crash-reporting tools.
 
 ## Information stored on your device
 
@@ -106,7 +106,7 @@ Sync works only after you connect to Drive.
 - Recordings, audio and video files, and files larger than 20 MB are not uploaded.
 - To show which account is connected, the app reads your email address from Drive and stores it on your device. It is deleted when you disconnect.
 
-The app uses information received from Google APIs only for sync. It does not transfer that information elsewhere or use it for advertising. Saydraft's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+The app uses information received from Google APIs only for sync. It does not transfer that information elsewhere or use it for advertising. Sidedot's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ## Android Auto Backup
 
@@ -116,7 +116,7 @@ If Google backup is turned on for your device, Android backs up your notes, imag
 
 - **Export**: Notes, images, and recordings are passed to the app you choose. After that, the other app's policy applies.
 - **Backup**: Back up in Settings saves all notes and images as one zip file in the location you choose. Recordings are included only if you choose to include them. The file is not encrypted, and if you choose a cloud app, it is stored with that service.
-- **Access from other apps**: If you pick a Saydraft note, image, or folder in a file manager or in another app's file picker, that app can read and change what you picked. Recordings and the trash are not visible to other apps.
+- **Access from other apps**: If you pick a Sidedot note, image, or folder in a file manager or in another app's file picker, that app can read and change what you picked. Recordings and the trash are not visible to other apps.
 - **Web images**: If a note contains a web image address, the app loads the image from that address when you open the note. The server hosting the image receives your device's IP address.
 - **Links**: Web links in your notes open in a browser.
 
